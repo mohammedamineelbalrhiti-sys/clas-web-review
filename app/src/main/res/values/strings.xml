@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">CLAS</string>
+    <string name="app_tagline">رفيقتكِ الأنيقة لصحة دورتكِ ورفاهيتكِ</string>
+    <string name="nav_today">اليوم</string>
+    <string name="nav_calendar">التقويم</string>
+    <string name="nav_log">تسجيل</string>
+    <string name="nav_learn">تعلّمي</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="wellness_disclaimer">هذا التطبيق للأغراض التوعوية والتتبع الشخصي فقط ولا يُغني عن استشارة الطبيب المختص.</string>
+    <string name="synthetic_data_notice">بيانات تجريبية محلية للعرض فقط — لا يتم الاتصال بأي قاعدة بيانات صحية حقيقية.</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_profile_avatar">الصورة الشخصية</string>
+    <string name="cd_learn_hero">صورة المقال المميز</string>
+    <string name="cd_pregnancy_bloom">زهرة متابعة الحمل</string>
+    <string name="cd_cycle_ring">حلقة تتبع الدورة الشهرية</string>
+    <string name="cd_bookmark">حفظ المقال</string>
+    <string name="cd_close">إغلاق</string>
+</resources>

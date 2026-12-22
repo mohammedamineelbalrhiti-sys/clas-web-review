@@ -1,0 +1,26 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local environment files & secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Logs & temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+.cache/
+.vercel/
+.DS_Store
+Thumbs.db

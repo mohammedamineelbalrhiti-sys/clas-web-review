@@ -1,0 +1,8 @@
+{
+  "name": "Remix CLAS",
+  "description": "Blush-rose women\u0027s health and menstrual cycle tracking companion with calendar, daily wellness logs, pregnancy mode, insights, reports, and a live Gemini wellness guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

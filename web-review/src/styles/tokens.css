@@ -1,0 +1,129 @@
+/* CLAS Design System — Faithful port of Color.kt, Theme.kt & Type.kt */
+
+@font-face {
+  font-family: 'Amiri';
+  src: url('/fonts/amiri.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tajawal';
+  src: url('/fonts/tajawal.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Light Blush-Rose Brand Palette (Color.kt) */
+  --primary: #e24e79;
+  --on-primary: #ffffff;
+  --primary-container: #fde4ec;
+  --on-primary-container: #8c1f44;
+
+  --secondary: #c95f86;
+  --on-secondary: #ffffff;
+  --secondary-container: #fcecf1;
+  --on-secondary-container: #5e233a;
+
+  --tertiary: #9c6b98;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #f3e9f3;
+  --on-tertiary-container: #4c284b;
+
+  --background: #fff6f8;
+  --on-background: #2a1c21;
+  --surface: #ffffff;
+  --on-surface: #2a1c21;
+  --surface-variant: #fbeff3;
+  --on-surface-variant: #735963;
+  --outline: #f0d5de;
+  --outline-variant: #f6e5eb;
+
+  --hero-top: #ffdfea;
+  --hero-mid: #fff1f5;
+  --hero-bottom: #fff6f8;
+
+  --period: #e24e79;
+  --predicted-period: #f199b4;
+  --fertile: #d86796;
+  --fertile-fill: #fce4ee;
+  --ovulation: #a82858;
+  --sleep: #9c6b98;
+  --mood: #e47c6e;
+  --success: #4f8e6f;
+  --success-fill: #eaf5ee;
+  --error: #b32645;
+  --error-fill: #fce8ec;
+  --soft-divider: #f6e5eb;
+
+  --hero-gradient: linear-gradient(180deg, var(--hero-top) 0%, var(--hero-mid) 52%, var(--hero-bottom) 100%);
+  --ring-track-alpha: 0.75;
+  --ring-glow: rgba(226, 78, 121, 0.16);
+  --ring-inner-bg: rgba(255, 255, 255, 0.88);
+  --card-shadow: 0 2px 10px rgba(140, 31, 68, 0.06);
+  --nav-shadow: 0 -2px 16px rgba(42, 28, 33, 0.06);
+
+  /* Fonts (Type.kt) */
+  --font-editorial: 'Amiri', Georgia, serif;
+  --font-sans: 'Tajawal', system-ui, -apple-system, sans-serif;
+
+  /* Radii (ClasShapes) */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-card: 24px;
+  --radius-lg: 28px;
+  --radius-xl: 36px;
+  --radius-pill: 9999px;
+}
+
+[data-theme='dark'] {
+  /* Dark Velvety Plum-Rose Palette (Color.kt) */
+  --primary: #ff7ea5;
+  --on-primary: #460d21;
+  --primary-container: #542133;
+  --on-primary-container: #ffd6e3;
+
+  --secondary: #e5a0b8;
+  --on-secondary: #421728;
+  --secondary-container: #3b1e29;
+  --on-secondary-container: #f7dce5;
+
+  --tertiary: #cba3c8;
+  --on-tertiary: #341b33;
+  --tertiary-container: #3b243b;
+  --on-tertiary-container: #f0dbf0;
+
+  --background: #1a1014;
+  --on-background: #fceff3;
+  --surface: #26181e;
+  --on-surface: #fceff3;
+  --surface-variant: #322027;
+  --on-surface-variant: #ccaab6;
+  --outline: #4a2f3a;
+  --outline-variant: #38232c;
+
+  --hero-top: #3e1c2a;
+  --hero-mid: #28151d;
+  --hero-bottom: #1a1014;
+
+  --period: #ff6b97;
+  --predicted-period: #c26b87;
+  --fertile: #e889b0;
+  --fertile-fill: #3e2030;
+  --ovulation: #ffa3c0;
+  --sleep: #cba3c8;
+  --mood: #f2998c;
+  --success: #81c79e;
+  --success-fill: #1e3328;
+  --error: #ff8aa0;
+  --error-fill: #421c25;
+  --soft-divider: #38232c;
+
+  --ring-glow: rgba(255, 126, 165, 0.22);
+  --ring-inner-bg: rgba(38, 24, 30, 0.92);
+  --card-shadow: none;
+  --nav-shadow: 0 -2px 20px rgba(0, 0, 0, 0.35);
+}
